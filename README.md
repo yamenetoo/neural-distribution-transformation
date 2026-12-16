@@ -143,7 +143,7 @@ parity, and the CLI.
 
 ## Reproducibility
 
-The seed is fixed (`20261015`) in `Config`, to support repeatable experiments. Exact numerical agreement across dependency versions, hardware and parallel execution settings is not guaranteed. Absolute timings are
+The seed is fixed (`20261015`) in `Config` to support repeatable experiments. Exact numerical agreement across dependency versions, hardware and parallel execution settings is not guaranteed. Absolute timings are
 hardware dependent, so the `scaling` experiment reports its own machine.
 
 ## Citation
