@@ -163,3 +163,11 @@ See [CITATION.cff](CITATION.cff) for software citation metadata.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## Related statistical software
+
+- [xgamma](https://github.com/yamenetoo/xgamma) — Probability distributions and parametric estimation.
+- [Statistical-Repository](https://github.com/yamenetoo/Statistical-Repository) — Distribution modeling, inference and reliability tools.
+- [nuclear-mass-peel-cqr](https://github.com/yamenetoo/nuclear-mass-peel-cqr) — Conformal prediction intervals under extrapolation.
+
+If this software helps your research or teaching, consider starring the relevant repository and citing the applicable work.
