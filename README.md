@@ -27,6 +27,13 @@ N(x) = c + sum_j s_j [ relu(x - t_j) - relu(x - t_{j+1}) ],   s_j >= 0
 
 ## Install
 
+Requires Python 3.9 or later. Clone the repository first:
+
+```sh
+git clone https://github.com/yamenetoo/neural-distribution-transformation.git
+cd neural-distribution-transformation
+```
+
 ```sh
 pip install -e ".[full]"     # package + torch, joblib, matplotlib, pandas
 pip install -e .             # core only: numpy + scipy
@@ -125,7 +132,8 @@ paper's tables. The package supersedes it and reproduces the same numbers.
 ## Tests
 
 ```sh
-pytest -q
+python -m pip install -e ".[dev]"
+python -m pytest -q
 ```
 
 Covers the design matrix against the literal ReLU form, monotonicity for random
@@ -135,11 +143,12 @@ parity, and the CLI.
 
 ## Reproducibility
 
-The seed is fixed (`20261015`) in `Config`, so every accuracy number is bit-identical
-between runs; only the timing experiment varies, as it must. Absolute timings are
+The seed is fixed (`20261015`) in `Config`, to support repeatable experiments. Exact numerical agreement across dependency versions, hardware and parallel execution settings is not guaranteed. Absolute timings are
 hardware dependent, so the `scaling` experiment reports its own machine.
 
 ## Citation
+
+See [CITATION.cff](CITATION.cff) for software citation metadata.
 
 ```bibtex
 @article{almohamad2026ndt,
